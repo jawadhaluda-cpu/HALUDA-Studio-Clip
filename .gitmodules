@@ -7,3 +7,6 @@
 [submodule "tools/lip-sync"]
 	path = tools/lip-sync
 	url = https://github.com/bytedance/LatentSync.git
+[submodule "tools/video-enhancer"]
+	path = tools/video-enhancer
+	url = https://github.com/sczhou/CodeFormer.git
