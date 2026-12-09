@@ -4,3 +4,6 @@
 [submodule "tools/identity-trainer"]
 	path = tools/identity-trainer
 	url = https://github.com/bghira/SimpleTuner.git
+[submodule "tools/lip-sync"]
+	path = tools/lip-sync
+	url = https://github.com/bytedance/LatentSync.git
