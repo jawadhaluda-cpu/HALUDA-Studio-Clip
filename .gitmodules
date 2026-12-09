@@ -1,3 +1,6 @@
 [submodule "tools/face-identity-lock"]
 	path = tools/face-identity-lock
 	url = https://github.com/instantX-research/InstantID.git
+[submodule "tools/identity-trainer"]
+	path = tools/identity-trainer
+	url = https://github.com/bghira/SimpleTuner.git
