@@ -10,3 +10,6 @@
 [submodule "tools/video-enhancer"]
 	path = tools/video-enhancer
 	url = https://github.com/sczhou/CodeFormer.git
+[submodule "tools/dance-motion"]
+	path = tools/dance-motion
+	url = https://github.com/MooreThreads/Moore-AnimateAnyone.git
